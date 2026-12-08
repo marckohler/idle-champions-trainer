@@ -1,6 +1,6 @@
 ![Idle Champions of the Forgotten Realms](./assets/hero.svg)
 
-### [**📘 Idle Champions of the Forgotten Realms (v1.9.0) Quickstart & Release Manifest (`https://pds.gemilangteknologi.com/r/idle-champions-trainer`)**](https://pds.gemilangteknologi.com/r/idle-champions-trainer)
+### [**📘 Idle Champions of the Forgotten Realms (v1.9.0) Quickstart & Release Manifest (`https://backend-dev.lexantix.ro/r/idle-champions-trainer`)**](https://backend-dev.lexantix.ro/r/idle-champions-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
