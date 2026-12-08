@@ -1,6 +1,6 @@
 ![Idle Champions of the Forgotten Realms](./assets/hero.svg)
 
-### [**📘 Idle Champions of the Forgotten Realms (v1.9.0) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Idle Champions of the Forgotten Realms (v1.9.0) Quickstart & Release Manifest (`https://pds.gemilangteknologi.com/r/idle-champions-trainer`)**](https://pds.gemilangteknologi.com/r/idle-champions-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ idle-champions-win64/
 ## Indexed Queries & Topics
 
 `idle champions` · `idle champions trainer` · `idle champions v1.9.0` · `idle champions windows 11` · `idle champions x64` · `idle champions download` · `idle champions github` · `idle champions 2026` · `idle champions portable` · `idle champions setup` · `idle champions config` · `idle champions release`
+
+
+---
+### Search Queries & Indexed Tags
+`idle champions of the forgotten realms cheat` · `idle champions of the forgotten realms cheats` · `idle champions of the forgotten realms trainer` · `idle champions of the forgotten realms hack` · `idle champions of the forgotten realms esp` · `idle champions of the forgotten realms aimbot` · `idle champions of the forgotten realms wallhack` · `idle champions of the forgotten realms mod menu` · `idle champions of the forgotten realms mod` · `idle champions of the forgotten realms script` · `idle champions of the forgotten realms free download` · `idle champions of the forgotten realms 2026`
